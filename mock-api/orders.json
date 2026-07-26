@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ORD-1048",
+    "customer": "Aarav Mehta",
+    "items": ["Wireless barcode scanner", "Thermal labels"],
+    "amount": 18499,
+    "status": "Delivered",
+    "placed_at": "2026-07-18T09:20:00Z"
+  },
+  {
+    "id": "ORD-1049",
+    "customer": "Priya Nair",
+    "items": ["POS receipt printer", "Cash drawer"],
+    "amount": 22990,
+    "status": "In Transit",
+    "placed_at": "2026-07-19T11:45:00Z"
+  },
+  {
+    "id": "ORD-1050",
+    "customer": "Kabir Sethi",
+    "items": ["Inventory tablet", "Protective case"],
+    "amount": 31980,
+    "status": "Packed",
+    "placed_at": "2026-07-20T14:05:00Z"
+  },
+  {
+    "id": "ORD-1051",
+    "customer": "Meera Shah",
+    "items": ["Smart shelf tags", "Gateway hub", "Mounting kit"],
+    "amount": 42750,
+    "status": "Processing",
+    "placed_at": "2026-07-21T08:10:00Z"
+  },
+  {
+    "id": "ORD-1052",
+    "customer": "Rohan Iyer",
+    "items": ["Delivery route phone", "Vehicle charger"],
+    "amount": 16500,
+    "status": "Cancelled",
+    "placed_at": "2026-07-21T16:35:00Z"
+  },
+  {
+    "id": "ORD-1053",
+    "customer": "Nisha Kapoor",
+    "items": ["Kitchen display screen"],
+    "amount": 28500,
+    "status": "Delivered",
+    "placed_at": "2026-07-22T10:25:00Z"
+  },
+  {
+    "id": "ORD-1054",
+    "customer": "Dev Malhotra",
+    "items": ["RFID reader", "Asset tags"],
+    "amount": 35750,
+    "status": "In Transit",
+    "placed_at": "2026-07-23T12:15:00Z"
+  },
+  {
+    "id": "ORD-1055",
+    "customer": "Ananya Rao",
+    "items": ["Mobile payment terminal", "Docking station"],
+    "amount": 24240,
+    "status": "Processing",
+    "placed_at": "2026-07-24T07:50:00Z"
+  }
+]
